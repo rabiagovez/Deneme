@@ -1,0 +1,11 @@
+C:\Users\rabia\Documents\GitHub\DenemeProje\DenemeProje.Core\bin\Debug\net9.0\DenemeProje.Core.deps.json
+C:\Users\rabia\Documents\GitHub\DenemeProje\DenemeProje.Core\bin\Debug\net9.0\DenemeProje.Core.dll
+C:\Users\rabia\Documents\GitHub\DenemeProje\DenemeProje.Core\bin\Debug\net9.0\DenemeProje.Core.pdb
+C:\Users\rabia\Documents\GitHub\DenemeProje\DenemeProje.Core\obj\Debug\net9.0\DenemeProje.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rabia\Documents\GitHub\DenemeProje\DenemeProje.Core\obj\Debug\net9.0\DenemeProje.Core.AssemblyInfoInputs.cache
+C:\Users\rabia\Documents\GitHub\DenemeProje\DenemeProje.Core\obj\Debug\net9.0\DenemeProje.Core.AssemblyInfo.cs
+C:\Users\rabia\Documents\GitHub\DenemeProje\DenemeProje.Core\obj\Debug\net9.0\DenemeProje.Core.csproj.CoreCompileInputs.cache
+C:\Users\rabia\Documents\GitHub\DenemeProje\DenemeProje.Core\obj\Debug\net9.0\DenemeProje.Core.dll
+C:\Users\rabia\Documents\GitHub\DenemeProje\DenemeProje.Core\obj\Debug\net9.0\refint\DenemeProje.Core.dll
+C:\Users\rabia\Documents\GitHub\DenemeProje\DenemeProje.Core\obj\Debug\net9.0\DenemeProje.Core.pdb
+C:\Users\rabia\Documents\GitHub\DenemeProje\DenemeProje.Core\obj\Debug\net9.0\ref\DenemeProje.Core.dll
